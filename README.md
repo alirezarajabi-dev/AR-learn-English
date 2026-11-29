@@ -1,4 +1,4 @@
-# AR English · Real experience. Simple English.
+# AR English: Real experience. Simple English.
 
 A free English-learning app for Persian speakers, designed and written by Alireza Rajabi.
 
